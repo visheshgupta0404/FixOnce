@@ -2,7 +2,6 @@
 
 FixOnce is an on-call teammate that remembers. When a service breaks, it shows the on-call engineer
 what happened last time, what worked, what made it worse, and offers a safe fix as one tap.
-Built for the Meko challenge, Track A, at hackCBS 9.0. Deadline: submit by 10 AM, 1 Nov.
 
 ## Meko build datapack: `fixonce-build` (Check T)
 - Before every task: recall from `fixonce-build` (contract, decisions, conventions).
@@ -12,7 +11,7 @@ Built for the Meko challenge, Track A, at hackCBS 9.0. Deadline: submit by 10 AM
 - Never store keys, tokens or personal data in `fixonce-build`.
 - Never read or write the product datapack from here. The product never reads `fixonce-build`.
 
-## What judges check (Meko brief, Track A)
+## Acceptance checks
 - A1: the same flow with Meko ON vs OFF gives clearly different results (`POST /settings/meko`).
 - A2: at least 3 Meko uses with a reason each (recall before reasoning, extracted memories,
   promotion to shared knowledge, sharing across agents and users, documents).
@@ -31,7 +30,7 @@ inside their own infra (mentor feedback: no third-party server sees their data).
 - `backend/fixonce/orchestrator.py`: incident flow + watcher
 - `backend/fixonce/main.py`: API endpoints from the contract
 - `backend/fixonce/store.py`: incident store, in-memory; may move to YugabyteDB
-- `backend/fixonce/web/index.html`: the page judges see (shipped inside the package)
+- `backend/fixonce/web/index.html`: the page users see (shipped inside the package)
 - `backend/fixonce/__init__.py` (`configure`, `create_app`) and `cli.py`: the package's public surface
 
 ## Rules

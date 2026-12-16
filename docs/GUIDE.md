@@ -8,8 +8,6 @@ At 3 AM, the junior engineer on call should not have to rediscover yesterday's f
 shows what happened last time, what worked, what made it worse, and a suggested action to approve.
 Lessons live in [Meko](https://mekodata.ai), ready for the next incident and the next shift.
 
-Built at **hackCBS 9.0 · Meko challenge · Track A**.
-
 [Quick start](#quick-start) · [Five-minute demo](#five-minute-demo) · [How Meko is used](#how-meko-is-used-and-why) · [Use your own service](#use-your-own-service) · [Meko feature proposal](feature-proposal.md)
 
 ![FixOnce: service health, team memory, recalled evidence and an Apply fix button](ui/laptop-light.png)

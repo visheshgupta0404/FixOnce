@@ -6,7 +6,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 
-Built at **hackCBS 9.0** (Meko challenge, Track A) by Vedansh Mathur, Vishal Verma and Vishesh Gupta.
+Built by Vedansh Mathur, Vishal Verma and Vishesh Gupta.
 
 ![FixOnce dashboard: service health, team memory, recalled evidence and an Apply fix button](docs/ui/laptop-dark.png)
 

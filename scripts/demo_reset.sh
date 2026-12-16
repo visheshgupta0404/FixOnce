@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reset the demo between judges: shop back to healthy, incidents cleared, Meko switch set.
+# Reset the demo between runs: shop back to healthy, incidents cleared, Meko switch set.
 # Lessons in Meko are kept. Usage: scripts/demo_reset.sh [on|off]   (default: off, the demo starts OFF)
 #   FIXONCE_URL=http://<vm-ip>:8000 scripts/demo_reset.sh
 set -euo pipefail
@@ -30,5 +30,5 @@ RATE="$(grep -o '"error_rate":[0-9.]*' <<<"$METRICS" | cut -d: -f2)"
 awk -v r="${RATE:-1}" 'BEGIN { exit !(r < 0.05) }' || { echo "FAIL: shop error rate is $RATE, not healthy"; fail=1; }
 [ "$INCIDENTS" = "[]" ] || { echo "FAIL: incidents not cleared"; fail=1; }
 grep -q '"meko_backend":"fake-meko"' <<<"$STATUS" && echo "WARNING: running on the offline fake memory, not real Meko"
-[ "$fail" = 0 ] && echo "OK: demo reset, Meko $MEKO, ready for the next judge"
+[ "$fail" = 0 ] && echo "OK: demo reset, Meko $MEKO, ready for the next run"
 exit "$fail"

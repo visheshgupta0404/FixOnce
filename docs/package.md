@@ -2,7 +2,7 @@
 
 ## Why a package
 
-Our mentor at hackCBS liked the idea but pointed out that most companies are not comfortable
+A mentor liked the idea but pointed out that most companies are not comfortable
 sending production incidents (logs, metrics, what broke and how) to a third-party app. So FixOnce
 ships as a pip package. A company installs it and runs it inside its own infrastructure, next to the
 service it watches. There is no FixOnce server and no telemetry. Data leaves the process only for:
@@ -36,7 +36,7 @@ The `[gemini]` extra installs the Gemini client. Leave it out if you will not us
 
 | Command | What it does |
 | --- | --- |
-| `fixonce demo` | Page, agents and the demo shop simulation in one process (what judges see) |
+| `fixonce demo` | Page, agents and the demo shop simulation in one process (the full demo) |
 | `fixonce serve --target http://svc:9000` | Watch your own HTTP service |
 | `fixonce serve --target pkg.module:Obj` | Watch through a Python adapter (a class is created with no arguments) |
 | `fixonce seed` | Write the seeded demo history into your Meko datapack (demo only, once) |

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs the judged flow through the API: Meko ON must fix it first time, Meko OFF must not.
+# Runs the demo flow through the API: Meko ON must fix it first time, Meko OFF must not.
 # On real Meko + Gemini each run uses about 8 Gemini requests (free tier: 20 per model per day) and leaves
 # practice lessons in Meko: clear them afterwards with scripts/forget_practice_lessons.py.
 # Usage: FIXONCE_URL=http://localhost:8000 scripts/demo_smoke.sh   (takes about a minute)

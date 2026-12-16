@@ -1,6 +1,6 @@
 # Meko feature proposal: correctable shared knowledge
 
-Team FixOnce (Vedansh Mathur, Vishal Verma, Vishesh Gupta), hackCBS 9.0, Meko challenge Track A.
+Team FixOnce (Vedansh Mathur, Vishal Verma, Vishesh Gupta).
 
 ## 1. The friction
 
